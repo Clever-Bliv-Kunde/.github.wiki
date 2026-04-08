@@ -31,5 +31,4 @@ To create/deploy Azure resources you need permissions for your application in or
 3. Find your new service principals in portal.azure.com and copy the Object IDs (this is the Service Principal ID).
 4. Create a new PR for this repo (.github) and add the service principal IDs to the respective `non-production` and `production` environments JSONs.
 5. When merged the Github Action will assign the needed roles to your service principals.
-6. For each of your environment create 3 secrets; `AZURE_CLIENT_ID`, `AZURE_TENANT_ID`, `AZURE_SUBSCRIPTION_ID` and set the values to the respective values from your service principals.
-7. You are now able to run `az login` in your Github Workflows and provision resources.
+6. You are now able to run `az login` in your Github Workflows and provision resources.
