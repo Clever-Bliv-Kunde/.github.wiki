@@ -20,7 +20,8 @@ All the projects of the Bliv Kunde team is hostet in the `sales` subscriptions (
 - Sales Non-production: https://portal.azure.com/#@clevercpms.onmicrosoft.com/resource/subscriptions/a3ed1914-19af-422c-b942-e68e35f2250d/overview
 
 Sales Production = Production Environment
-Sals Non-production = Development & Staging Environment
+
+Sales Non-production = Development & Staging Environment
 
 ### Creating Priviliges
 
